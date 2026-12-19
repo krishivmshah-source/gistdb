@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gistdb-mvcc"
+version = "0.1.0"
+description = "Serverless MVCC sharded JSON/KV database piggybacking on GitHub Gists, zero-quota HTTP ETags, HLC 3-way CRDT merges, and client-side Encrypt-then-MAC."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "krishivmshah-source"}]
+dependencies = []
+
+[project.scripts]
+gistdb = "gistdb.cli:main"
